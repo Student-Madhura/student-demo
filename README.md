@@ -1,4 +1,4 @@
 # student-demo
 This is my first git repository
 <br>
-Author - Madhura More
+Author - Madhura(stu-demo)
